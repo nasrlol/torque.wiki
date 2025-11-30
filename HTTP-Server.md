@@ -1,0 +1,1 @@
+When the stress tests finish, the results of the test will be retrievable through a http route that will get hosted, this will allow users to check on the tests even when they are away.
