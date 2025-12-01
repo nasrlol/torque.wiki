@@ -4,3 +4,10 @@ When stress testing memory we want to move lot's of memory around, a lot and eve
 Which means in case it's not stable it could cause errors or crash and that would leave you there not knowing what exactly crashed. 
 
 My solution for moving  a lot of data around is creating a large data object. 
+
+Successfully allocated memory on the off-heap
+<img width="1384" height="421" alt="image" src="https://github.com/user-attachments/assets/9acf5a9c-e7e0-4456-9dc8-6d2cdcc214bc" />
+
+
+Currently having memory leaks...
+<img width="1320" height="79" alt="image" src="https://github.com/user-attachments/assets/d6f2a06f-aecc-486c-b107-75f2a501d477" />
