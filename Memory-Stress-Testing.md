@@ -11,3 +11,8 @@ Successfully allocated memory on the off-heap
 
 Currently having memory leaks...
 <img width="1320" height="79" alt="image" src="https://github.com/user-attachments/assets/d6f2a06f-aecc-486c-b107-75f2a501d477" />
+
+Fixed memory leaks, and stress test is actually working, no good fail safes yet but we have something
+
+
+<img width="1919" height="335" alt="image" src="https://github.com/user-attachments/assets/01180cf4-80e8-46a6-8dc8-00edc2ec7b0e" />
