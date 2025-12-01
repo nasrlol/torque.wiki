@@ -16,3 +16,9 @@ Fixed memory leaks, and stress test is actually working, no good fail safes yet 
 
 
 <img width="1919" height="335" alt="image" src="https://github.com/user-attachments/assets/01180cf4-80e8-46a6-8dc8-00edc2ec7b0e" />
+
+
+still having memory leaks i think, all instances should be closed, but i am doing the correct error handling in my code,
+maybe I'm not closing the fibers correctly
+
+<img width="1919" height="617" alt="image" src="https://github.com/user-attachments/assets/2a42d410-a246-4961-bff6-0819aa31236c" />
